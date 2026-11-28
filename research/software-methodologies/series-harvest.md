@@ -1,5 +1,6 @@
 # Software methodologies series — research harvest
 
+> **Outline:** [series-outline-history.md](series-outline-history.md) is the first-draft article list for the historical series (Series 1 of three).
 > **Built from:** `claude_chat.md` (inventory and post outline), `ai_sdlc_chat.md` (vibe coding → Agentic Software Engineering), `yada_chat.md` (methodology + reference-implementation framing)
 > **Status:** Working harvest. Ideas are extracted from those three chats; the supporting sources were verified on 2026-11-21 and are linked inline and in [section 5](#5-vetted-sources). Claims that could not be verified are flagged there and must not be cited as fact.
 > **Scope note:** The YADA naming and domain discussion was excluded. Only its structural idea — a methodology paired with a named reference implementation, like Agile → Scrum — is retained as a possible series framing.

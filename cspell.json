@@ -112,7 +112,19 @@
         "UnitedHealth",
         "HarmonyCares",
         "postmortems",
-        "Eagon"
+        "Eagon",
+        "Sommerville",
+        "Royce",
+        "Thayer",
+        "Larman",
+        "Basili",
+        "Boehm",
+        "Saravanos",
+        "DSDM",
+        "rulebook",
+        "overcorrect",
+        "mindshare",
+        "timeboxes"
     ],
     "dictionaries": ["en_US", "software-terms", "python"],
     "dictionaryDefinitions": [

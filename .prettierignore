@@ -3,6 +3,7 @@ dist
 .astro
 package-lock.json
 public/images
+research
 src/content/articles
 *.ai
 *.sketch
